@@ -7,14 +7,14 @@ export const profile = {
   name: "Marshall Presson",
   first: "Marshall",
   fullName: "Marshall Presson Nimuno",
-  role: "Full-Stack & Mobile Engineer",
+  role: "Full-stack engineer | payments, bookings and workflow automation",
   roles: ["Full-Stack Engineer", "Mobile Engineer", "Payments & Integrations Engineer", "Web3 Builder"],
-  oneLiner: "I'm Marshall Presson, a software engineer building web and mobile apps, payment integrations and creator tools.",
-  headline: "I ship web and mobile products where the payment flow can't fail.",
+  oneLiner: "I'm Marshall Presson. I build software that helps businesses take payments, manage bookings and cut manual work.",
+  headline: "I build software for payments, bookings and business workflows.",
   intro:
-    "Full-stack and mobile software engineer with 3+ years shipping payment flows, marketplaces and creator tools. Lead Developer at TipStack (Solana creator payments). Open to full-time and contract roles, remote.",
+    "Full-stack engineer with 3+ years building payment flows, booking systems and web and mobile products. Based in Eket, Nigeria, and open to remote full-time and contract work.",
   summary:
-    "Full-stack engineer with 3+ years shipping web and cross-platform products: creator payments, e-commerce, service marketplaces and business platforms. I turn business requirements into working user journeys, integrate the services that make them real (Paystack, Stripe, OAuth2, Solana wallets), and care about debugging, maintainability and clear communication.",
+    "Full-stack engineer with 3+ years building web and mobile products. My work includes server-side payment verification for live event voting and ticketing, WhatsApp booking for a home-services marketplace, and API integrations for checkout and customer workflows.",
   about: [
     "I'm Marshall, an engineer from Eket, Akwa Ibom, Nigeria. I started in 2022 doing IT support and teaching computer classes at Eagle Bliss Empire, taught myself mobile development, and have been shipping products for clients and teams ever since.",
     "Today I lead development at TipStack, a creator monetization platform on Solana, and develop Kendibo, a home-services marketplace at the MVP stage. I also contract for businesses that need a platform redesigned, a marketplace built, or a payment flow that just works.",
@@ -152,14 +152,14 @@ export const projects: Project[] = [
     color: "#0B7A44",
     ink: "light",
     pattern: "grid",
-    summary: "A pre-launch home-services marketplace intended to help customers find professionals and providers access jobs.",
+    summary: "A home-services marketplace that helps customers find and book local service professionals.",
     problem: "Finding a reliable plumber, electrician or cleaner runs on word of mouth. Customers can't compare providers, and good providers can't reach new customers.",
     approach: "Mapped the platform as two products sharing one core: the customer journey (discover → compare → book) and the provider journey (onboard → receive jobs → manage work), then built the MVP around booking as the central object.",
     decisions: "Kept v1 scope to discovery, booking and provider operations; payments, ratings and dispute handling were sequenced for after launch to get real usage data first.",
     challenges: "Balancing a two-sided marketplace: designing flows that work for customers without overloading providers, and defining clear launch-readiness criteria for a small team.",
-    result: "MVP and pre-launch product with a WhatsApp agent; the team reports winning a hackathon. An early-access site is available for customers and service partners.",
+    result: "A live MVP for market validation, with a mobile app and a WhatsApp booking bot.",
     stack: ["React", "Node.js", "Firebase"], // TODO: confirm exact stack
-    live: "https://kendibo.ng",
+    live: "https://app.kendibo.ng/onboarding",
     shots: [{ src: "/shots/kendibo-home.jpg", label: "Landing page" }, { src: "/shots/kendibo-2.jpg", label: "How it works" }, { src: "/shots/kendibo-3.jpg", label: "Services" }],
   },
   {
@@ -303,11 +303,11 @@ projects.push(
     featured: true, color: "#8A6408", ink: "light", pattern: "dots", logo: "/logos/nextgen.png", live: "https://nextgentalenttv.com",
     summary: "An e-voting, event ticketing and commerce platform for talent shows: organisers run contests and sell tickets, fans vote and watch live.",
     problem: "Talent show organisers were stitching together separate tools for voting, ticket sales, livestreams and payments.",
-    approach: "One platform with role-based accounts (fans and organisers), event discovery, paid voting, ticketing, a gallery, livestream and adverts.",
+    approach: "Built the public voting and ticketing flows on one platform. The backend verifies the Flutterwave reference, amount and currency before issuing a ticket or crediting votes.",
     decisions: "Separate organiser onboarding (register?role=organiser) from fan sign-up; Google sign-in alongside email to reduce friction at the moment of voting.",
-    challenges: "Designing voting and checkout flows that stay fast and fair under traffic spikes during live shows.",
-    result: "Live at nextgentalenttv.com with organiser and fan accounts, events, voting and ticketing.",
-    stack: ["React", "Node.js"], // TODO: confirm stack
+    challenges: "Keeping payment confirmation and ticket or vote issuance consistent when customers retry checkout or return after an interruption.",
+    result: "Shipped public voting and ticketing for Miss Nova Nigeria 2026.",
+    stack: ["React", "Node.js", "Express", "MySQL", "Flutterwave"],
     shots: [{ src: "/shots/nextgen-home.jpg", label: "Home & featured events" }, { src: "/shots/nextgen-2.jpg", label: "Platform stats" }, { src: "/shots/nextgen-login.jpg", label: "Sign in (fans & organisers)" }],
   },
   {
@@ -348,7 +348,7 @@ export const experience: Role[] = [
     summary: "Built a WhatsApp agent and worked on customer and provider journeys, service discovery, booking and launch readiness for a home-services marketplace." },
   { title: "Media Specialist Volunteer", org: "GDG Eket", orgId: "gdg", period: "Oct 2026 — Present", place: "Eket · Hybrid", badge: "Volunteer",
     summary: "Event photography, interviews, highlight reels and promotional content for DevFest Eket and community events." },
-  { title: "Full-Stack Engineer", org: "Komewells Global Services Limited", orgId: "komewells", period: "Jul 2025 — Present", place: "Remote", badge: "Freelance",
+  { title: "Full-Stack Engineer", org: "Komewells Global Services Limited", orgId: "komewells", period: "2025–2026", place: "Remote", badge: "Contract",
     summary: "Platform redesign, marketplace development and travel-booking integration, with attention to backend architecture and user flows." },
   { title: "Representative", org: "WordCamp Eket", orgId: "wordcamp", period: "Apr 2025 — Present", place: "Eket · Hybrid", badge: "Community",
     summary: "Community event planning and photography; part of the organizing team for the inaugural WordCamp Eket in 2026." },
@@ -365,7 +365,7 @@ export const experience: Role[] = [
 ];
 
 export const education = [
-  { title: "B.Sc. Computer Science", org: "Miva Open University", period: "2025 — 2028", note: "In progress" },
+  { title: "B.Sc. Computer Science", org: "Miva Open University", period: "2025–2028 (expected)", note: "In progress" },
   { title: "Frontend Web Development", org: "GOPRO Web Academy", period: "2023", note: "Certificate" },
   { title: "Mobile App Development", org: "Udemy", period: "2022", note: "Certificate" },
   { title: "AI Automation & Data Analytics", org: "EvolveHQ Talent Hub", period: "Ongoing", note: "Programme" },
