@@ -75,9 +75,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <Reveal className="mt-14 rounded-2xl border border-line bg-surface p-8">
           <p className="eyebrow">Result</p>
           <p className="mt-3 text-xl leading-relaxed">{p.result}</p>
-          <ul className="mt-6 flex flex-wrap gap-2">
+          {p.stack.length > 0 && <ul className="mt-6 flex flex-wrap gap-2">
             {p.stack.map((t) => <li key={t} className="inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1.5 font-mono text-xs"><TechIcon name={t} size={13} />{t}</li>)}
-          </ul>
+          </ul>}
         </Reveal>
         <div className="mt-10 text-center"><a href="/projects/" className="text-sm font-medium underline underline-offset-4">View All Projects</a></div>
       </section>

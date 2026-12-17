@@ -126,12 +126,12 @@ export const projects: Project[] = [
     ink: "light",
     pattern: "topo",
     logo: "/logos/tipstack.png",
-    summary: "A creator rewards platform where fans connect a wallet and support creators in seconds.",
+    summary: "One link for creators to collect tips, offer memberships and subscriptions, sell digital products, and reward supporters.",
     problem: "Getting paid as a creator means juggling payment links, fees and confusing wallet set-ups. Every extra step in onboarding or checkout loses a supporter.",
     approach: "Built the product in React + Vite around two journeys: creator onboarding and supporter checkout. Wallet connection and on-chain payment are treated as one flow, so a supporter never leaves the creator's page.",
     decisions: "Used Dynamic SDK as the wallet layer with Phantom on Solana, rather than hand-rolling wallet adapters, to keep onboarding consistent and reduce integration surface. Preview deployments on Vercel for every branch so product changes can be reviewed live.",
     challenges: "Wallet SDK configuration behaved differently across environments. I traced issues from the UI through SDK config to network settings until each failure had a clear root cause, and documented the fixes for the team.",
-    result: "A working creator onboarding and wallet-connect payment flow in active iteration, with architecture ready for rewards and on-chain features.",
+    result: "Live at tipstack.fun. Creator onboarding, public creator pages and supporter checkout bring NGN and Solana stablecoin payments into one product.",
     stack: ["React", "Vite", "TypeScript", "Solana", "Vercel"],
     live: "https://tipstack.fun",
     shots: [
@@ -152,12 +152,12 @@ export const projects: Project[] = [
     color: "#0B7A44",
     ink: "light",
     pattern: "grid",
-    summary: "A home-services marketplace that helps customers find and book local service professionals.",
+    summary: "A home-services marketplace for Uyo. Customers can start a booking in the app or on WhatsApp; local professionals get a way to receive and manage jobs.",
     problem: "Finding a reliable plumber, electrician or cleaner runs on word of mouth. Customers can't compare providers, and good providers can't reach new customers.",
     approach: "Mapped the platform as two products sharing one core: the customer journey (discover → compare → book) and the provider journey (onboard → receive jobs → manage work), then built the MVP around booking as the central object.",
-    decisions: "Kept v1 scope to discovery, booking and provider operations; payments, ratings and dispute handling were sequenced for after launch to get real usage data first.",
+    decisions: "Put booking at the centre of the MVP: capture the service request, match it to a provider and coordinate the visit. Used WhatsApp as a second entry point so a first-time customer does not have to install the app.",
     challenges: "Balancing a two-sided marketplace: designing flows that work for customers without overloading providers, and defining clear launch-readiness criteria for a small team.",
-    result: "A live MVP for market validation, with a mobile app and a WhatsApp booking bot.",
+    result: "Shipped the mobile MVP and WhatsApp booking bot for market validation in Uyo. Kendibo placed second at the 2026 Next Gen Summit Hackathon.",
     stack: ["React", "Node.js", "Firebase"], // TODO: confirm exact stack
     live: "https://app.kendibo.ng/onboarding",
     shots: [{ src: "/shots/kendibo-home.jpg", label: "Landing page" }, { src: "/shots/kendibo-2.jpg", label: "How it works" }, { src: "/shots/kendibo-3.jpg", label: "Services" }],
@@ -287,6 +287,17 @@ export const projects: Project[] = [
 // Client projects added from logos supplied by Marshall. TODO: confirm descriptions, years and links.
 projects.push(
   {
+    slug: "awards-campaign", name: "Awards Campaign", year: "2026", platform: "Client project", kicker: "Campaign results & production incident", role: "Full-Stack Developer",
+    featured: false, color: "#312E81", ink: "light", pattern: "grid",
+    summary: "A client awards platform generated 5,000 leads and over ₦5 million in under two weeks.",
+    problem: "An awards client needed a public platform that could handle a short, high-traffic campaign.",
+    approach: "Built and launched the platform, then handled production troubleshooting when the site started returning 502 and 504 errors.",
+    decisions: "Investigated the gateway errors as a production incident instead of treating the symptoms as proof of a security breach.",
+    challenges: "The outage interrupted an active campaign. I traced the errors to their source so the client could respond to the actual issue.",
+    result: "The campaign recorded 5,000 leads and over ₦5 million in under two weeks.",
+    stack: [],
+  },
+  {
     slug: "aso-eva", name: "Asoeva Awards", year: "2026", platform: "Voting platform", kicker: "Official public voting platform", role: "Full-Stack Developer",
     featured: false, color: "#111111", ink: "light", pattern: "rings", logo: "/logos/asoeva.jpg", live: "https://asoeva.vercel.app",
     summary: "The official public voting portal for the Asoeva Awards, run by the Association of Event Vendors: browse award categories, search nominees and vote.",
@@ -299,15 +310,16 @@ projects.push(
     shots: [{ src: "/shots/asoeva-home.jpg", label: "Voting portal" }, { src: "/shots/asoeva-2.jpg", label: "Award categories" }],
   },
   {
-    slug: "nextgen-talent-tv", name: "NextGen Talent TV", year: "2026", platform: "Web platform", kicker: "E-voting, tickets & commerce platform", role: "Full-Stack Developer",
+    slug: "nextgen-talent-tv", name: "NextGen Talent TV", year: "2026", platform: "Web platform", kicker: "Event ticketing, paid voting & commerce", role: "Full-Stack Developer",
     featured: true, color: "#8A6408", ink: "light", pattern: "dots", logo: "/logos/nextgen.png", live: "https://nextgentalenttv.com",
-    summary: "An e-voting, event ticketing and commerce platform for talent shows: organisers run contests and sell tickets, fans vote and watch live.",
+    summary: "Event organisers can sell tickets, run paid voting and manage events in one place. Fans can buy a ticket, vote and watch live.",
     problem: "Talent show organisers were stitching together separate tools for voting, ticket sales, livestreams and payments.",
     approach: "Built the public voting and ticketing flows on one platform. The backend verifies the Flutterwave reference, amount and currency before issuing a ticket or crediting votes.",
     decisions: "Separate organiser onboarding (register?role=organiser) from fan sign-up; Google sign-in alongside email to reduce friction at the moment of voting.",
-    challenges: "Keeping payment confirmation and ticket or vote issuance consistent when customers retry checkout or return after an interruption.",
-    result: "Shipped public voting and ticketing for Miss Nova Nigeria 2026.",
+    challenges: "A payment callback can arrive late or twice. I kept verification and fulfilment separate so a repeated confirmation does not issue another ticket or credit the same vote twice. I also restored support for older contestant links after a URL change during live voting.",
+    result: "Shipped public voting and QR-code ticketing for Miss Nova Nigeria 2026, including ticket purchase and door check-in.",
     stack: ["React", "Node.js", "Express", "MySQL", "Flutterwave"],
+    link: { label: "See organiser ticketing features", href: "https://nextgentalenttv.com/become-an-organizer" },
     shots: [{ src: "/shots/nextgen-home.jpg", label: "Home & featured events" }, { src: "/shots/nextgen-2.jpg", label: "Platform stats" }, { src: "/shots/nextgen-login.jpg", label: "Sign in (fans & organisers)" }],
   },
   {
@@ -403,9 +415,9 @@ export const qualities = [
 
 export const principles = [
   { title: "Understand the problem first", body: "Before writing code I make sure I know who the system serves, what constraints exist and what failure looks like." },
-  { title: "Design for failure", body: "Payments time out, wallets disconnect, webhooks arrive twice. I build explicit states, retries and idempotency for the paths that go wrong." },
+  { title: "Design for failure", body: "Payments time out, wallets disconnect, webhooks arrive twice. I build explicit states, retries and idempotency for the paths that go wrong. I built a checkout with fallback across Paystack, Flutterwave, Bachs, FossaPay and bank transfer, with the default switchable from the admin panel without a redeploy." },
   { title: "Ship in small increments", body: "A working slice in front of users this week beats a perfect plan next quarter. I iterate from real feedback." },
-  { title: "Debug from symptoms to root cause", body: "I trace problems through UI, SDK config, network and API until I can explain exactly why something broke." },
+  { title: "Debug from symptoms to root cause", body: "When an awards platform started returning 502 and 504 errors mid-campaign, I traced the failure instead of assuming the site had been compromised." },
   { title: "Make systems maintainable", body: "Clear structure, consistent conventions and documentation, so the next change is safe and predictable." },
   { title: "Explain it simply", body: "If I can't explain a system to a non-engineer, I don't understand it well enough. Clear docs, clear PRs, clear demos." },
 ];
