@@ -9,8 +9,8 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains", display: "swap" });
 const sixcaps = Six_Caps({ weight: "400", subsets: ["latin"], variable: "--font-sixcaps", display: "swap" });
 
-const title = `${profile.name} | Software Engineer & Mobile Developer`;
-const description = "Marshall Presson is a full-stack software engineer and mobile developer in Nigeria, building web and mobile apps, creator tools and payment integrations.";
+const title = `${profile.name} | Full-Stack Engineer, Payments & Automation`;
+const description = "Marshall Presson is a full-stack engineer in Nigeria building payment integrations, booking systems and workflow automation for web and mobile.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.siteUrl),

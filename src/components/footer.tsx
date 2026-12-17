@@ -38,6 +38,17 @@ export function Footer() {
         </div>
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/15 py-7 text-sm text-[#a6a9b1]">
           <a href="#top" className="inline-flex min-h-11 items-center gap-2 transition hover:text-white"><ArrowUp size={15} /> Back to top</a>
+          <a href="https://websitelaunches.com/site/marshallpresson.cv" target="_blank" rel="noopener" className="inline-flex max-w-full rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#668cff]">
+            <img
+              src="https://websitelaunches.com/badge/marshallpresson.cv.svg?theme=dark"
+              alt="Established online - Public launch record"
+              width={255}
+              height={55}
+              loading="lazy"
+              decoding="async"
+              className="h-auto max-w-full"
+            />
+          </a>
           <span>© {new Date().getFullYear()} {profile.name}. All rights reserved.</span>
         </div>
         <div aria-hidden="true" className="select-none overflow-hidden pt-6 leading-[0.78]">
