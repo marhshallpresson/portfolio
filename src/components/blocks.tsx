@@ -1,7 +1,7 @@
 import { ArrowRight, ArrowUpRight, CalendarDays, Heart, Rocket, Check, ChevronDown, Code2, CreditCard, Film, Search, Server, Smartphone, Sparkles, Layers, Shield, Bug, Wrench, MessageSquare } from "lucide-react";
 import { communityWork, orgs, principles, process, profile, projects, qualities, recognition, services, stats, toolbelt, type Project } from "@/data/profile";
 import { SocialIcon, TechIcon, Tile } from "./logos";
-import { BrowserFrame, Counter, MaskTitle, Pattern, PhotoSlider, ProjectLogo, Reveal, Typewriter } from "./widgets";
+import { BrowserFrame, MaskTitle, Pattern, PhotoSlider, ProjectLogo, Reveal, Typewriter } from "./widgets";
 
 export const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 export function CommunityWork() {
@@ -75,7 +75,7 @@ export function MarqueeStats() {
         <dl className={`${wrap} grid grid-cols-2 overflow-hidden rounded-2xl border border-line bg-surface md:grid-cols-4`}>
           {stats.map((s, i) => (
             <div key={s.label} className={`p-6 sm:p-7 ${i % 2 ? "" : "border-r"} border-line md:border-r md:last:border-r-0 ${i < 2 ? "border-b md:border-b-0" : ""}`}>
-              <dd className="text-4xl font-semibold tracking-tight sm:text-5xl"><Counter value={s.value} suffix={s.suffix} /></dd>
+              <dd className="text-4xl font-semibold tracking-tight sm:text-5xl">{s.value}{s.suffix}</dd>
               <dt className="mt-1.5 text-sm text-muted">{s.label}</dt>
             </div>
           ))}
