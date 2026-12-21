@@ -1,3 +1,4 @@
+import { PaymentPlaybook } from "@/components/payment-playbook";
 import type { Metadata } from "next";
 import { GiantCTA, GiantHero, ProjectCard, wrap } from "@/components/blocks";
 import { Reveal } from "@/components/widgets";
@@ -16,6 +17,7 @@ export default function Projects() {
           </Reveal>
         ))}
       </section>
+      <PaymentPlaybook />
       <GiantCTA eyebrow="Have a project in mind?" word="Let's talk" href="/contact/" />
     </>
   );
