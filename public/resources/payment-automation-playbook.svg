@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<title>Payment verification flow</title>
+<desc>Practical ticket checkout design showing verification followed by one ticket despite repeat confirmation.</desc>
+<defs>
+  <linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#102033"/><stop offset="1" stop-color="#183651"/></linearGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b9d8e9" opacity=".16"/></pattern>
+</defs>
+<path fill="url(#background)" d="M0 0h800v500H0z"/>
+<path fill="url(#dots)" d="M0 0h800v500H0z"/>
+<rect x="52" y="48" width="696" height="404" rx="28" fill="#102033" stroke="#355772"/>
+<text x="84" y="108" fill="#a2f2cd" font-family="system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="3">TICKET CHECKOUT</text>
+<text x="84" y="178" fill="#f4fbff" font-family="system-ui,sans-serif" font-size="48" font-weight="750">One payment.</text>
+<text x="84" y="234" fill="#f4fbff" font-family="system-ui,sans-serif" font-size="48" font-weight="750">One ticket.</text>
+<rect x="84" y="280" width="270" height="72" rx="14" fill="#1c3952" stroke="#517590"/>
+<rect x="444" y="280" width="270" height="72" rx="14" fill="#a2f2cd"/>
+<path d="M372 316h54m-14-13 14 13-14 13" fill="none" stroke="#a2f2cd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="324" fill="#f4fbff" font-family="system-ui,sans-serif" font-size="24" font-weight="650">Verify payment</text>
+<text x="470" y="324" fill="#102033" font-family="system-ui,sans-serif" font-size="24" font-weight="750">Issue one ticket</text>
+<text x="84" y="407" fill="#c0d4e3" font-family="system-ui,sans-serif" font-size="23">Repeat confirmation? No extra ticket.</text>
+</svg>

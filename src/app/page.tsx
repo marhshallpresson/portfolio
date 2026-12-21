@@ -1,3 +1,4 @@
+import { PaymentPlaybook } from "@/components/payment-playbook";
 import { Approach, Awards, Companies, CommunityWork, Qualities, FindMe, GiantCTA, GiantHero, Intro, MarqueeStats, SectionHead, Services, Tagline, wrap } from "@/components/blocks";
 import { projects, profile } from "@/data/profile";
 import { ContactForm, ProjectStack, ResumeTabs, SkillWords } from "@/components/widgets";
@@ -8,6 +9,7 @@ export default function Home() {
       <GiantHero word="Marshall" sub={profile.oneLiner} right="Featured Projects" />
       <Intro />
       <ProjectStack items={projects.filter((p) => p.featured)} />
+      <PaymentPlaybook />
       <Tagline />
       <MarqueeStats />
       <Qualities />
